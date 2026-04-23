@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: baozistore
+  datasource:
+    url: jdbc:h2:mem:baozistore
+    username: diogo
+    password: baozistore
+  jpa:
+    database:platform: org.hibernate.dialect.H2Dialect
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
